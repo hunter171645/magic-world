@@ -1,0 +1,412 @@
+
+
+:root {
+  --bg: #dceeff;
+  --bg-light: #edf6ff;
+  --card: #ffffff;
+  --card-hover: #e8f3ff;
+  --blue: #2b91fd;
+  --blue-medium: #3390ee;
+  --blue-light: #218ff7;
+  --gold: #ffffff;
+  --text: #24466b;
+  --muted: #38699e;
+  --border: #056cc7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+/* CABEÇALHO */
+
+.header {
+  min-height: 76px;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-light);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  font-family: "Cinzel", serif;
+  color: var(--blue);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.brand::first-letter {
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+  font-size: 13px;
+  color: var(--blue);
+}
+
+nav a:hover {
+  color: var(--blue-medium);
+}
+
+/* APRESENTAÇÃO */
+
+.hero {
+  min-height: 520px;
+  padding: 90px 10%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(
+    90deg,
+    #dceeff 10%,
+    #dceeffdd 48%,
+    #dceeff55 100%
+  );
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.eyebrow {
+  color: var(--blue-medium);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-family: "Cinzel", serif;
+  font-size: clamp(38px, 6vw, 68px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 20px 0;
+  color: var(--blue);
+}
+
+.hero h1 span,
+.intro h2 span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.hero p {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+  max-width: 470px;
+}
+
+.main-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 22px;
+  background: var(--blue);
+  color: white;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.main-button:hover {
+  background: var(--blue-medium);
+  transform: translateY(-3px);
+}
+
+/* INTRODUÇÃO */
+
+.intro {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+  padding: 85px 20px 55px;
+}
+
+.intro h2 {
+  font-family: "Cinzel", serif;
+  font-size: clamp(27px, 4vw, 39px);
+  font-weight: 400;
+  margin: 15px 0;
+  color: var(--blue);
+}
+
+.intro p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* LINHA DO TEMPO */
+
+.timeline-section {
+  padding: 30px 0 90px;
+}
+
+.container {
+  width: 88%;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  font-family: "Cinzel", serif;
+  font-weight: 400;
+  color: var(--blue);
+  font-size: 32px;
+  margin-top: 10px;
+}
+
+/* PESQUISA E FILTROS */
+
+.filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.filters input,
+.filters select {
+  width: 100%;
+  padding: 15px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--blue);
+  outline: none;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: var(--blue-medium);
+}
+
+/* DÉCADAS */
+
+.decade-section {
+  margin-bottom: 55px;
+  scroll-margin-top: 100px;
+}
+
+.decade-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--border);
+}
+
+.decade-heading h3 {
+  font-family: "Cinzel", serif;
+  font-size: 23px;
+  font-weight: 500;
+  color: var(--blue);
+}
+
+.decade-heading span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* GRADE */
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* CARDS */
+
+.media-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  overflow: hidden;
+  transition: .3s;
+  cursor: pointer;
+  box-shadow: 0 4px 15px #24548612;
+}
+
+.media-card:hover {
+  transform: translateY(-6px);
+  background: var(--card-hover);
+  border-color: var(--blue-light);
+  box-shadow: 0 12px 25px #24548620;
+}
+
+.media-card:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+
+.media-info {
+  padding: 20px;
+}
+
+.media-type {
+  color: var(--blue-medium);
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.media-info h4 {
+  font-family: "Cinzel", serif;
+  color: var(--blue);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+.media-info p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.open-label {
+  display: block;
+  margin-top: 15px;
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* MODAL */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: #0a3b74bb;
+  z-index: 20;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  background: var(--bg-light);
+  border-radius: 9px;
+  padding: 40px;
+  box-shadow: 0 15px 50px #17385f40;
+}
+
+.close-modal {
+  position: absolute;
+  top: 10px;
+  right: 18px;
+  border: none;
+  background: transparent;
+  color: var(--blue);
+  font-size: 30px;
+  cursor: pointer;
+}
+
+/* DETALHES */
+
+.detail-layout {
+  display: block;
+}
+
+.detail-info h2 {
+  font-family: "Cinzel", serif;
+  font-size: 30px;
+  color: var(--blue);
+  margin: 15px 0;
+}
+
+.detail-info p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.detail-year {
+  display: inline-block;
+  color: var(--blue-medium);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 7px 13px;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+/* RESULTADO VAZIO */
+
+.empty-message {
+  text-align: center;
+  padding: 50px 20px;
+  color: var(--muted);
+}
+
+/* RODAPÉ */
+
+.footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #c5e0f8;
+  border-top: 1px solid var(--border);
+}
+
+.footer p {
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.footer small {
+  color: var(--blue-medium);
+  font-size: 10px;
+  letter-spacing: 2px;
+}

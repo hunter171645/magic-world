@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dceeff">
+
+  <meta
+    name="description"
+    content="Explore a história das animações Disney através de uma linha do tempo."
+  >
+
+  <title>Magic World | História Disney</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+
+  <header class="header">
+
+    <a href="#timeline" class="brand">
+      ✦ MAGIC WORLD
+    </a>
+
+    <nav>
+      <a href="#timeline">
+        Linha do tempo
+      </a>
+    </nav>
+
+  </header>
+
+
+  <!-- CONTEÚDO PRINCIPAL -->
+
+  <main>
+
+    <!-- APRESENTAÇÃO -->
+
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <span class="eyebrow">
+          UMA VIAGEM PELA MAGIA
+        </span>
+
+        <h1>
+          A história da <span>Disney</span>
+        </h1>
+
+        <p>
+          Descubra a evolução das animações que marcaram gerações.
+          Explore décadas e relembre grandes clássicos.
+        </p>
+
+        <a href="#timeline" class="main-button">
+          EXPLORAR LINHA DO TEMPO →
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- LINHA DO TEMPO -->
+
+    <section class="timeline-section" id="timeline">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+
+            <span class="eyebrow">
+              EXPLORE POR DÉCADA
+            </span>
+
+            <h2>
+              Linha do tempo
+            </h2>
+
+          </div>
+
+        </div>
+
+
+        <!-- PESQUISA E FILTROS -->
+
+        <div class="filters">
+
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Pesquisar filme..."
+            aria-label="Pesquisar filme"
+          >
+
+          <select
+            id="decadeFilter"
+            aria-label="Filtrar por década"
+          >
+
+            <option value="all">
+              Todas as décadas
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <!-- FILMES -->
+
+        <div id="timelineContent"></div>
+
+
+        <!-- RESULTADO VAZIO -->
+
+        <p
+          id="emptyMessage"
+          class="empty-message"
+          hidden
+        >
+          Nenhum filme encontrado.
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- MODAL DE DETALHES -->
+
+  <div
+    class="modal"
+    id="movieModal"
+    aria-hidden="true"
+  >
+
+    <div
+      class="modal-content"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="movieTitle"
+    >
+
+      <button
+        class="close-modal"
+        id="closeModal"
+        aria-label="Fechar"
+        type="button"
+      >
+        ×
+      </button>
+
+      <div id="movieDetails"></div>
+
+    </div>
+
+  </div>
+
+
+  <!-- RODAPÉ -->
+
+  <footer class="footer">
+
+    <a href="#timeline" class="brand">
+      ✦ MAGIC WORLD
+    </a>
+
+    <p>
+      Uma viagem pela história da animação.
+    </p>
+
+    <small>
+      © 2026 · MAGIC WORLD
+    </small>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
